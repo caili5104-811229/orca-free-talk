@@ -1,0 +1,33 @@
+{
+  "manifestVersion": 2,
+  "id": "free-talk",
+  "name": "Free Talk · 自由对话",
+  "version": "1.0.0",
+  "description": "Speak Mandarin with your active Orca chat on Windows. Local dictation, optional hands-free sending and spoken replies. 中文连续语音对话，支持插话和转写确认。",
+  "engines": {
+    "orca": ">=1.4.314"
+  },
+  "execution": "trusted-worker",
+  "pluginApi": 1,
+  "main": "src/worker.ts",
+  "contributes": {
+    "panels": [
+      {
+        "id": "free-talk",
+        "title": "Free Talk · 自由对话",
+        "icon": {
+          "path": "M2 10v4 M6 6v12 M10 2v20 M14 8v8 M18 5v14 M22 10v4"
+        },
+        "entry": "src/panel.tsx",
+        "ui": "components"
+      }
+    ]
+  },
+  "capabilities": [],
+  "cover": {
+    "path": "assets/cover.png",
+    "alt": "Free Talk 自由对话 · Windows 中文语音，薄荷绿声波对话气泡"
+  },
+  "publisher": "caili5104-811229",
+  "license": "MIT"
+}
